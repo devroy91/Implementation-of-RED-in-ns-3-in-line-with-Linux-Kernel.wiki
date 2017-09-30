@@ -11,3 +11,4 @@
 ### Week 2 (September 24 - 30,2017)
 
 * **Cloned and pushed ns-3-dev to the repository**.
+* **Learnt basics of git and github**.
