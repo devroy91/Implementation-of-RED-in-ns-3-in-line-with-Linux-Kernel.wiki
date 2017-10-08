@@ -16,5 +16,5 @@
 ### Week 3 (October 1 - 7, 2017)
 
 * **Learnt how to compile and run programs on ns-3**.
-* **Started studying Linux source code of RED implementation in net/sched/sch_red.c **
+* **Started studying Linux source code of RED implementation in net/sched/sch_red.c**
 * **Started understanding RED implementation in net/red.h**
