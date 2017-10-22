@@ -21,3 +21,7 @@
 
 ### Week 4 (October 8 - 14, 2017)
 *  **Continued Week 3's work of Reading and understanding the RED Implementation**
+
+### Week 5 (October 15 - 21, 2017)
+*  **Identified the Differences between the linux implementation and ns-3 implementation of RED**
+*  **Understood basic models of ns-3 like nodes, netdevices etc and compiled and ran the examples**
