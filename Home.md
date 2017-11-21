@@ -23,6 +23,31 @@
 *  **Continued Week 3's work of Reading and understanding the RED Implementation**
 
 ### Week 5 (October 15 - 21, 2017)
-*  **Identified the Differences between the linux implementation and ns-3 implementation of RED**
+*  **Identified some Differences between the linux implementation and ns-3 implementation of RED**
 *  **Understood basic models of ns-3 like nodes, netdevices etc and compiled and ran the examples**
 *  **Updated Readme, added brief description and overview of the project**
+
+
+### Week 6 (October 22 - 28, 2017)
+* **Discussed the observed differences with the TAs**
+* **Continued reading Linux and ns3 code**
+
+
+### Week 7 (October 29 - November 4, 2017)
+* **Updated qCount values of ns3**
+* **Discussed about the implemented changes with TAs**
+
+
+### Week 8 (November 5 - November 11, 2017)
+* **Reverted the changes made to qcount**
+* **Started understanding timer implementations of ns3**
+
+
+### Week 9 (November 12 - November 18, 2017)
+* **Modified UpdateMaxP function of ns3 to incorporate the timer function**
+* **Modified InitializeParams to setup the timer** 
+
+
+### Week 10 (November 19 - November 25, 2017)
+* **Plotted graphs for comparing the modified version of RED with the original version**
+* **Made some changes to UpdateMaxP to factor in idle time calculation.**
